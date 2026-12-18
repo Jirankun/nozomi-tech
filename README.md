@@ -1,5 +1,8 @@
 # Website yang terinspirasi dari anime ChaoS;HEAd
 
+<img src="image.png" width="500px">
+<p>source form ChaoS;HEAd VN - NozomiTech site page</p>
+
 website ini saya buat karena terinspirasi dan penasaran dengan anime tersebut
 saya membuat ulang semua kode 100% tanpa AI, dan semua asset saya kerjakan sendiri
 
